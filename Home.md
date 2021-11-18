@@ -2,9 +2,9 @@ Welcome to the JAVAShovel wiki!
 
 versions:
   1.0 (for free. download and import open-source.java . features: 2%)
-  2.0 (not for free. pay, download and import js.java . features: 5%)
-  3.0 (not for free. pay, download and import js.java . features: 25%)
-  4.0 (not for free. pay, download and import js.java . features: 54%)
+     2.0 (not for free. pay 1$ for month, download and import js.java . features: 5%)
+        3.0 (not for free. pay 2$ for month, download and import js.java . features: 25%)
+           4.0 (not for free. pay 3$ for month, download and import js.java . features: 54%)
 
 	
 JAVA Shovel Documentation
