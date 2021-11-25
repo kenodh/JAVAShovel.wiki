@@ -9,8 +9,8 @@ versions:
 	
 JAVA Shovel Documentation
 
-Build your Java programs easily
-Import JAVA Shovel library. You just have to call functions! Want to get a user input? Just import our library and call input("I want a user input : ").
+Build your Java programs easily.
+Import JAVA Shovel library. You just have to call functions! Want to get a user input? Just import our library and write js j = new js(); j.input("I want a user input : ").
 
 WOW! Isn't it!
 	
