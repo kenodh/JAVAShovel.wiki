@@ -15,7 +15,7 @@ Import JAVA Shovel library. You just have to call functions! Want to get a user 
 WOW! Isn't it!
 	
 Build advanced 
-​​​​​​​java programs in minuits!
+​​​​​ java programs in minuits!
 Just call functions!
 	
 Create basic gui programs​​​​​​
